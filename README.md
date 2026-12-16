@@ -58,8 +58,21 @@ Puedes ver y usar la herramienta en línea. No está permitido copiar, modificar
 
 ## Material de terceros
 
-- **Referencia principal:** Morales Quintana, María Soledad. *Manual de armonía*. 3.ª ed. Santiago: Universidad de Chile, Facultad de Artes, Departamento de Música y Sonido, 2000. Las 17 frases de 8 a 10 compases se basan en los acordes y reglas de los §§ 91–92 y 97–100 (págs. 60–70); cada frase indica en pantalla la página correspondiente. El cifrado y las duplicaciones que revisa el verificador siguen ese manual.
-- **Modulaciones de 16 compases:** usan técnicas generales de la armonía tonal y no provienen del manual de Morales.
+- **Referencia principal:** Morales Quintana, María Soledad. *Manual de armonía*. 3.ª ed. Santiago: Universidad de Chile, Facultad de Artes, Departamento de Música y Sonología, mayo de 2000 (1.ª y 2.ª ed.: Ediciones Musicales INTEM, 1989 y 1993). Todas las frases se basan en los acordes y reglas de los §§ 91–100 (págs. 60–70), y cada una indica en pantalla su página. El cifrado y las duplicaciones que revisa el verificador siguen ese manual.
+- **Ejemplos de Morales reproducidos:** se compararon las frases con los ejemplos musicales de las págs. 60–70. Estos enlaces reproducen la disposición a cuatro voces de un ejemplo del libro, y el comentario de cada frase lo indica:
+
+| Frase | Compases | Ejemplo de María Soledad Morales Quintana |
+|---|---|---|
+| N6 – I6/4 – V7 – I | 6–8 | «Cadencia clásica» N6 – I6/4 – V7 – I, pág. 61 |
+| N6 – V7 – I | 6–8 | N6 – V7 – I, pág. 61 |
+| N6 – V6/5 – I | 5–6 | N6 – V6/5 – I, pág. 61 |
+| VI – N6/5 – I6/4 – V7 – I | 5–6 | VI – N6/5 – I6/4, pág. 62 |
+| A6♯/5♭ – V – I | 6–7 | A6/5 – V – I (quintas de Mozart), pág. 68 |
+| It6♯ – V7 – I (otras inversiones) | 6–7 | It6 – V7 – I, pág. 67 |
+| F6♯/4 (tríada) – V – I (4.ª versión, menor) | 5–6 | F6/4 – V – I, pág. 68 |
+| A6♯/5♭ – I6/4 – V7 – I (otras inversiones, menor) | 6 | A6/5 – I6/4 – V7 – I, pág. 68 |
+
+- **Modulaciones de 16 compases:** aplican técnicas descritas en el mismo manual: VII7 con 7ª disminuida (§ 94, pág. 63; la frase hacia fa♯ sigue el plan del ejemplo de la pág. 64, de do menor a fa♯ menor), tríada con 5ª aumentada (§ 93, pág. 62) y sexta alemana = V7 (§ 100, pág. 70). Las progresiones y las voces son propias.
 - **Notación:** [VexFlow](https://github.com/0xfe/vexflow) 4.2.3, de Mohit Muthanna Cheppudira y colaboradores, licencia MIT, cargado desde jsDelivr.
 - **Muestras de piano** (`piano/*.mp3`): [Salamander Grand Piano V3](https://sfzinstruments.github.io/pianos/salamander), de Alexander Holm, licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Las muestras fueron recortadas y convertidas a mono. Siguen bajo su licencia original, no bajo la reserva de derechos de arriba.
 - **Coro y clavecín:** sintetizados en el navegador, sin grabaciones de terceros: formantes de vocal y el método de cuerda pulsada de Karplus, K. y Strong, A. (1983), «Digital Synthesis of Plucked-String and Drum Timbres», *Computer Music Journal*, 7(2), 43–55.
