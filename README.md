@@ -25,7 +25,7 @@ Cada frase funciona como un ejercicio de *Figured harmony at the keyboard* de R.
 
 ### Modulaciones enarmónicas
 
-Morales Quintana (2000, p. 62) presenta la modulación enarmónica como inmediata. Aquí se prepara para que no suene a golpe:
+Basado en Morales Quintana (2000, p. 62) quien presenta la modulación enarmónica en su texto se tomaron algunos elementos para ampliar algunas estructuras:
 
 1. El acorde que será pivote suena primero (c. 3–4) con su función normal en el tono principal.
 2. En los c. 5–7 la tónica principal no vuelve en estado fundamental: cadencias rotas, dominantes secundarias y tónica en primera inversión.
