@@ -9,7 +9,7 @@
 *Haz clic en la imagen para abrir la herramienta.*
 
 **Autor:** Víctor Caces Riquelme · victorcaces@gmail.com · Licenciado en Ciencias y Artes Musicales, PUCV (Chile)
-**Versión:** 4.2 (17-12-2026)
+**Versión:** 4.3 (17-12-2026)
 **Desarrollo:** con asistencia de Claude (Anthropic) en la programación.
 
 ## Qué es
@@ -25,7 +25,13 @@ Cada frase funciona como un ejercicio de *Figured harmony at the keyboard* de R.
 
 ### Modulaciones enarmónicas
 
-El acorde que cambia de función está en los c. 7–8, lejos de la cadencia final, y dura una blanca en 4/4 y en 3/4: el ritmo armónico no se acelera en el cambio y el acorde de resolución también es largo, para que la modulación respire antes y después sin que la música se detenga. Se escribe con la ortografía de los ejemplos de Morales Quintana (2000, pp. 64 y 70): las voces cuya nota no cambia de nombre la mantienen, y solo la nota que cambia se divide en dos figuras ligadas (por ejemplo, fa♯ ligado a sol♭). No se repite el acorde: suena un solo acorde continuo que resuelve en el tono nuevo, al que se llega y del que se sale por notas comunes y grados conjuntos.
+Morales Quintana (2000, p. 62) presenta la modulación enarmónica como inmediata. Aquí se prepara para que no suene a golpe:
+
+1. El acorde que será pivote suena primero (c. 3–4) con su función normal en el tono principal.
+2. En los c. 5–7 la tónica principal no vuelve en estado fundamental: cadencias rotas, dominantes secundarias y tónica en primera inversión.
+3. En los c. 7–8 el pivote dura una blanca, con la ortografía de los ejemplos del libro (pp. 64 y 70): solo la nota que cambia de nombre se divide en dos figuras ligadas.
+4. El pivote resuelve en el I6/4 cadencial o en el VI del tono nuevo, no en su tónica (salvo la tríada aumentada, cuya sensible en el bajo obliga a ir a la tónica, que pasa sin cadencia).
+5. La tónica nueva en estado fundamental llega hacia el c. 11–12, y los c. 13–16 la confirman.
 
 | Frase | Compás | Pivote en el c. | Destino (desde do) | Morales Quintana (2000) |
 |---|---|---|---|---|
