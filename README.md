@@ -9,7 +9,7 @@
 *Haz clic en la imagen para abrir la herramienta.*
 
 **Autor:** Víctor Caces Riquelme · victorcaces@gmail.com · Licenciado en Ciencias y Artes Musicales, PUCV (Chile)
-**Versión:** 4.0 (16-12-2026)
+**Versión:** 4.1 (17-12-2026)
 **Desarrollo:** con asistencia de Claude (Anthropic) en la programación.
 
 ## Qué es
@@ -25,18 +25,18 @@ Cada frase funciona como un ejercicio de *Figured harmony at the keyboard* de R.
 
 ### Modulaciones enarmónicas
 
-El acorde que cambia de función está en los c. 7–8, lejos de la cadencia final, y los c. 8–16 confirman el tono nuevo. El cambio se presenta de dos formas: un acorde ligado que se reescribe a mitad de compás, o un solo acorde largo con doble cifrado.
+El acorde que cambia de función está en los c. 7–8, lejos de la cadencia final, y dura lo mismo que los acordes vecinos (blanca en 4/4, negra en 3/4). Se escribe con la ortografía de los ejemplos de Morales Quintana (2000, pp. 64 y 70): las voces cuya nota no cambia de nombre la mantienen, y solo la nota que cambia se divide en dos figuras ligadas (por ejemplo, fa♯ ligado a sol♭). No se repite el acorde: suena un solo acorde continuo que resuelve en el tono nuevo, al que se llega y del que se sale por notas comunes y grados conjuntos.
 
-| Frase | Compás | Forma del pivote | Destino (desde do) | Morales Quintana (2000) |
+| Frase | Compás | Pivote en el c. | Destino (desde do) | Morales Quintana (2000) |
 |---|---|---|---|---|
-| A6♯/5♭ = V7 → tono del napolitano | 4/4 | un solo acorde con doble cifrado | tono del napolitano (re♭ mayor) | p. 70 |
-| V7/IV = sexta alemana → tono de la mediante | 4/4 | acorde ligado y reescrito | mi menor / mi mayor | p. 70 |
-| VII°7 = VII°7 de la (la♭ → sol♯) | 4/4 | acorde ligado y reescrito | la menor | p. 63 |
-| VII°7 = VII°7 de mi♭ (si → do♭) | 4/4 | un solo acorde con doble cifrado | mi♭ menor | p. 63 |
-| VII°7 = VII°7 de fa♯ (fa → mi♯, la♭ → sol♯) | 3/4 | acorde ligado y reescrito | fa♯ menor | p. 64 |
-| III+ = V+ de mi mayor (mi♭ → re♯, sol → fa𝄪) | 3/4 | acorde ligado y reescrito | mi mayor (desde menor) / la♭ mayor (desde mayor) | p. 62 |
-| V7 = sexta alemana → tono de la sensible | 3/4 | acorde ligado y reescrito | si menor / si mayor | p. 70 |
-| VII°7/V = VII°7 de mi (mi♭ → re♯) | 3/4 | acorde ligado y reescrito | mi menor | p. 63 |
+| A6♯/5♭ = V7 → tono del napolitano | 4/4 | 7 | tono del napolitano (re♭ mayor) | basado en p. 70 |
+| V7/IV = sexta alemana → tono de la mediante | 4/4 | 7 | mi menor / mi mayor | basado en p. 70 |
+| VII°7 = VII°7 de la (la♭ → sol♯) | 4/4 | 7 | la menor | basado en p. 63 |
+| VII°7 = VII°7 de mi♭ (si → do♭) | 4/4 | 8 | mi♭ menor | basado en p. 63 |
+| VII°7 = VII°7 de fa♯ (fa → mi♯, la♭ → sol♯) | 3/4 | 8 | fa♯ menor | basado en p. 64 |
+| III+ = V+ de mi mayor (mi♭ → re♯, sol → fa𝄪) | 3/4 | 8 | mi mayor (desde menor) / la♭ mayor (desde mayor) | basado en p. 62 |
+| V7 = sexta alemana → tono de la sensible | 3/4 | 8 | si menor / si mayor | basado en p. 70 |
+| VII°7/V = VII°7 de mi (mi♭ → re♯) | 3/4 | 8 | mi menor | basado en p. 63 |
 
 ## Aportes
 
@@ -66,19 +66,19 @@ Puedes ver y usar la herramienta en línea. No está permitido copiar, modificar
 
 - **Referencia principal:** Morales Quintana, M. S. (2000). *Manual de armonía* (3.ª ed.). Universidad de Chile, Facultad de Artes, Departamento de Música y Sonología. Primera y segunda edición: Ediciones Musicales INTEM, 1989 y 1993. Acordes, cifrado, duplicaciones y reglas de los §§ 91–100 (pp. 60–70).
 - **Método de los ejercicios:** Morris, R. O. (1933). *Figured harmony at the keyboard* (Partes 1–2). Oxford University Press. Se imita el tipo de ejercicio; las frases son propias.
-- **Enlaces que reproducen la disposición a cuatro voces de un ejemplo de Morales Quintana (2000)** (el comentario de cada frase lo indica):
+- **Citas textuales y «basado en»:** las 48 frases son propias y se basan en los acordes, reglas y ejemplos de los §§ 91–100; el encabezado de cada frase dice «Basado en Morales Quintana (2000), p. X». Solo estos enlaces tienen en cada voz las mismas notas que un ejemplo del libro (puede cambiar la figura rítmica) y se citan como textuales en el comentario. Donde en un modo cambian notas, el comentario dice «se basa en».
 
-| Frase | Compases | Ejemplo en Morales Quintana (2000) |
-|---|---|---|
-| Napolitano: N6 – I6/4 – V7 – I | 14–16 | La cadencia clásica N6 – I6/4 – V7 – I, p. 61 |
-| Napolitano: N6 – V7 – I (3ª disminuida) | 15–16 | El enlace N6 – V7 – I, p. 61 |
-| Napolitano: V7/N – N – N6 – V6/5 – I | 14 | El enlace N6 – V6/5, p. 61 |
-| Napolitano: VI – N6/5 – I6/4 – V7 – I | 14–15 | El enlace VI – N6/5 – I6/4, p. 62 |
-| Sexta italiana: It6♯ – V7 – VI (cadencia rota) | 13–14 | El enlace It6♯ – V7, p. 67 |
-| Sexta francesa: F6♯/4 (tríada) – V – V7 | 14 | El enlace F6♯/4 (tríada) – V, p. 68 |
-| Sexta alemana: A6♯/5♭ – V (quintas de Mozart) | 14 | El enlace A6♯/5♭ – V con quintas de Mozart, p. 68 |
-| Sexta alemana: A – I6/4 – V7 – VI – V7 – I | 13–14 | El enlace sexta alemana – I6/4, p. 68 |
-| Sexta alemana: A con 4ª doble aumentada – V7 – I (solo mayor) | 14–15 | El enlace A6♯/4♯♯ – V7 – I, p. 69 |
+| Frase | Compases | Textual en | Ejemplo en Morales Quintana (2000) |
+|---|---|---|---|
+| Napolitano: N6 – I6/4 – V7 – I | 14–16 | solo en mayor (en menor: «basado en») | La cadencia clásica N6 – I6/4 – V7 – I, p. 61 |
+| Napolitano: N6 – V7 – I (3ª disminuida) | 15–16 | solo en mayor (en menor: «basado en») | El enlace N6 – V7 – I, p. 61 |
+| Napolitano: V7/N – N – N6 – V6/5 – I | 14 | mayor y menor | El enlace N6 – V6/5, p. 61 |
+| Napolitano: VI – N6/5 – I6/4 – V7 – I | 14–15 | solo en menor (en mayor: «basado en») | El enlace VI – N6/5 – I6/4, p. 62 |
+| Sexta italiana: It6♯ – V7 – VI (cadencia rota) | 13–14 | mayor y menor | El enlace It6♯ – V7, p. 67 |
+| Sexta francesa: F6♯/4 (tríada) – V – V7 | 14 | mayor y menor | El enlace F6♯/4 (tríada) – V, p. 68 |
+| Sexta alemana: A6♯/5♭ – V7 (quintas de Mozart) | 14 | mayor y menor | El enlace A6♯/5♭ – V con quintas de Mozart, p. 68 |
+| Sexta alemana: A – I6/4 – V7 – VI – V7 – I | 13–14 | solo en menor (en mayor: «basado en») | El enlace sexta alemana – I6/4, p. 68 |
+| Sexta alemana: A con 4ª doble aumentada – V7 – I | 14–15 | solo en mayor (en menor: «basado en») | El enlace A6♯/4♯♯ – V7 – I, p. 69 |
 
 - **Notación:** [VexFlow](https://github.com/0xfe/vexflow) 4.2.3, de Mohit Muthanna Cheppudira y colaboradores, licencia MIT, cargado desde jsDelivr.
 - **Muestras de piano** (`piano/*.mp3`): [Salamander Grand Piano V3](https://sfzinstruments.github.io/pianos/salamander), de Alexander Holm, licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Recortadas y convertidas a mono; siguen bajo su licencia original.
