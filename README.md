@@ -9,7 +9,7 @@
 *Haz clic en la imagen para abrir la herramienta.*
 
 **Autor:** Víctor Caces Riquelme · victorcaces@gmail.com · Licenciado en Ciencias y Artes Musicales, PUCV (Chile)
-**Versión:** 4.4 (17-12-2026)
+**Versión:** 4.5 (17-12-2026)
 **Desarrollo:** con asistencia de Claude (Anthropic) en la programación.
 
 ## Qué es
@@ -25,7 +25,7 @@ Cada frase funciona como un ejercicio de *Figured harmony at the keyboard* de R.
 
 ### Modulaciones enarmónicas
 
-Basado en Morales Quintana (2000, p. 62), quien presenta la modulación enarmónica en su texto, se tomaron algunos elementos para ampliar la música sumando funciones transitorias y otros cifrados:
+Las modulaciones enarmónicas se basan en los procedimientos que expone Morales Quintana (2000, pp. 62–64 y 70): la tríada aumentada (§ 93), el acorde de séptima disminuida (§ 94) y la equivalencia entre la sexta alemana y el V7 (§ 100). Sobre esa base, y siguiendo el formato de bajo cifrado de Morris (1933), cada frase desarrolla la modulación en 16 compases, sumando funciones transitorias y otros cifrados:
 
 1. El acorde que será pivote suena primero (c. 3–4) con su función normal en el tono principal.
 2. En los c. 5–7 la tónica principal no vuelve en estado fundamental: cadencias rotas, dominantes secundarias y tónica en primera inversión.
@@ -72,7 +72,7 @@ Puedes ver y usar la herramienta en línea. No está permitido copiar, modificar
 
 - **Referencia principal:** Morales Quintana, M. S. (2000). *Manual de armonía* (3.ª ed.). Universidad de Chile, Facultad de Artes, Departamento de Música y Sonología. Primera y segunda edición: Ediciones Musicales INTEM, 1989 y 1993. Acordes, cifrado, duplicaciones y reglas de los §§ 91–100 (pp. 60–70).
 - **Método de los ejercicios:** Morris, R. O. (1933). *Figured harmony at the keyboard* (Partes 1–2). Oxford University Press. Se imita el tipo de ejercicio; las frases son propias.
-- **Citas textuales y «basado en»:** las 48 frases son propias y se basan en los acordes, reglas y ejemplos de los §§ 91–100; el encabezado de cada frase dice «Basado en Morales Quintana (2000), p. X». Solo estos enlaces tienen en cada voz las mismas notas que un ejemplo del libro (puede cambiar la figura rítmica) y se citan como textuales en el comentario. Donde en un modo cambian notas, el comentario dice «se basa en».
+- **Citas textuales y «basado en»:** las 48 frases son propias y se basan en los acordes, reglas y ejemplos de los §§ 91–100; el encabezado de cada frase dice «Basado en Morales Quintana (2000), p. X, y en Morris (1933)». Solo estos enlaces tienen en cada voz las mismas notas que un ejemplo del libro (puede cambiar la figura rítmica) y se citan como textuales en el comentario. Donde en un modo cambian notas, el comentario dice «se basa en».
 
 | Frase | Compases | Textual en | Ejemplo en Morales Quintana (2000) |
 |---|---|---|---|
