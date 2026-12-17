@@ -9,7 +9,7 @@
 *Haz clic en la imagen para abrir la herramienta.*
 
 **Autor:** Víctor Caces Riquelme · victorcaces@gmail.com · Licenciado en Ciencias y Artes Musicales, PUCV (Chile)
-**Versión:** 4.3 (17-12-2026)
+**Versión:** 4.4 (17-12-2026)
 **Desarrollo:** con asistencia de Claude (Anthropic) en la programación.
 
 ## Qué es
@@ -29,7 +29,7 @@ Morales Quintana (2000, p. 62) presenta la modulación enarmónica como inmediat
 
 1. El acorde que será pivote suena primero (c. 3–4) con su función normal en el tono principal.
 2. En los c. 5–7 la tónica principal no vuelve en estado fundamental: cadencias rotas, dominantes secundarias y tónica en primera inversión.
-3. En los c. 7–8 el pivote dura una blanca, con la ortografía de los ejemplos del libro (pp. 64 y 70): solo la nota que cambia de nombre se divide en dos figuras ligadas.
+3. El pivote dura una blanca en 4/4 (c. 7); en 3/4 ocupa el c. 7 completo y llega en el tiempo fuerte. Se escribe con la ortografía de los ejemplos del libro (pp. 64 y 70): solo la nota que cambia de nombre se divide en dos figuras ligadas.
 4. El pivote resuelve en el I6/4 cadencial o en el VI del tono nuevo, no en su tónica (salvo la tríada aumentada, cuya sensible en el bajo obliga a ir a la tónica, que pasa sin cadencia).
 5. La tónica nueva en estado fundamental llega hacia el c. 11–12, y los c. 13–16 la confirman.
 
@@ -50,7 +50,7 @@ Morales Quintana (2000, p. 62) presenta la modulación enarmónica como inmediat
 - **Modo ejercicio:** oculta soprano, contralto, tenor y análisis, y deja solo el bajo cifrado para realizarlo en papel o al teclado; luego se desactiva para comparar.
 - **Conducción de voces verificada:** quintas y octavas paralelas, saltos, intervalos aumentados, duplicaciones, sensibles, séptimas, sextas aumentadas y ♭2. Las 288 realizaciones (48 frases × 2 modos × 3 versiones) se revisaron en todas las tonalidades habilitadas sin errores de conducción. En algunas tonalidades una voz queda uno o dos semitonos fuera del registro habitual; la página lo muestra como aviso.
 - **Transporte correcto a las 30 tonalidades:** por intervalo, con la ortografía correcta (la sexta aumentada de do es la♭–fa♯) y dobles alteraciones donde corresponden. Las tonalidades cuyo destino sería teórico se desactivan.
-- **Tres realizaciones por frase y modo:** la segunda y la tercera cambian la soprano, algunas inversiones y agregan notas de paso y bordaduras verificadas.
+- **Tres realizaciones por frase y modo:** las dos primeras llevan notas de paso y bordaduras en negra entre acordes en blanca (sin cifrado, verificadas); la tercera es la realización sin adornos.
 - **Audio:** coro, clavecín y piano, con tempo, voces que se silencian y acordes que suenan al tocarlos.
 - **Comentario** de cada frase: dominantes secundarias, clímax, acorde alterado, cadencias y citas del libro.
 - **Colores por tonalidad**, iguales a los de *Mandala modal*: https://victorcaces.github.io/mandala-modal/
