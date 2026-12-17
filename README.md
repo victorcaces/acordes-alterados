@@ -9,7 +9,7 @@
 *Haz clic en la imagen para abrir la herramienta.*
 
 **Autor:** Víctor Caces Riquelme · victorcaces@gmail.com · Licenciado en Ciencias y Artes Musicales, PUCV (Chile)
-**Versión:** 4.1 (17-12-2026)
+**Versión:** 4.2 (17-12-2026)
 **Desarrollo:** con asistencia de Claude (Anthropic) en la programación.
 
 ## Qué es
@@ -25,7 +25,7 @@ Cada frase funciona como un ejercicio de *Figured harmony at the keyboard* de R.
 
 ### Modulaciones enarmónicas
 
-El acorde que cambia de función está en los c. 7–8, lejos de la cadencia final, y dura lo mismo que los acordes vecinos (blanca en 4/4, negra en 3/4). Se escribe con la ortografía de los ejemplos de Morales Quintana (2000, pp. 64 y 70): las voces cuya nota no cambia de nombre la mantienen, y solo la nota que cambia se divide en dos figuras ligadas (por ejemplo, fa♯ ligado a sol♭). No se repite el acorde: suena un solo acorde continuo que resuelve en el tono nuevo, al que se llega y del que se sale por notas comunes y grados conjuntos.
+El acorde que cambia de función está en los c. 7–8, lejos de la cadencia final, y dura una blanca en 4/4 y en 3/4: el ritmo armónico no se acelera en el cambio y el acorde de resolución también es largo, para que la modulación respire antes y después sin que la música se detenga. Se escribe con la ortografía de los ejemplos de Morales Quintana (2000, pp. 64 y 70): las voces cuya nota no cambia de nombre la mantienen, y solo la nota que cambia se divide en dos figuras ligadas (por ejemplo, fa♯ ligado a sol♭). No se repite el acorde: suena un solo acorde continuo que resuelve en el tono nuevo, al que se llega y del que se sale por notas comunes y grados conjuntos.
 
 | Frase | Compás | Pivote en el c. | Destino (desde do) | Morales Quintana (2000) |
 |---|---|---|---|---|
