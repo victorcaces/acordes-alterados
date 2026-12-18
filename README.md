@@ -1,6 +1,6 @@
 # Cadencias alteradas
 
-**Estudio de armonía a cuatro voces: 48 frases de 16 compases escritas como ejercicios de bajo cifrado a la manera de R. O. Morris, que llevan al acorde napolitano, a una sexta aumentada o a una modulación enarmónica. En pentagrama, con cifrado del bajo y análisis, transportables a las 30 tonalidades y con audio.** Material didáctico en español, basado en el *Manual de armonía* de María Soledad Morales Quintana (2000).
+Herramienta para estudiar en contexto los acordes alterados de la armonía tonal: el acorde napolitano, las sextas aumentadas italiana, francesa y alemana, y la modulación enarmónica. Reúne **48 frases a cuatro voces de 16 compases**, escritas en pentagrama y con su análisis, que se pueden transportar a las 30 tonalidades y escuchar con coro, clavecín o piano. Material didáctico en español.
 
 ▶ **Vista previa (úsalo en el navegador):** https://victorcaces.github.io/cadencias-alteradas/
 
@@ -9,19 +9,31 @@
 *Haz clic en la imagen para abrir la herramienta.*
 
 **Autor:** Víctor Caces Riquelme · victorcaces@gmail.com · Licenciado en Ciencias y Artes Musicales, PUCV (Chile)
-**Versión:** 4.6 (18-12-2026)
+**Versión:** 4.7 (18-12-2026)
 **Desarrollo:** con asistencia de Claude (Anthropic) en la programación.
 
-## Qué es
+## Las cadencias completas
 
-Una herramienta para estudiar los acordes alterados en contexto. Tiene **48 frases de 16 compases**, ocho por grupo, cuatro en 4/4 y cuatro en 3/4:
+El centro de la herramienta es el *Manual de armonía* de María Soledad Morales Quintana. Cada frase muestra la cadencia completa, con sus cuatro voces escritas —soprano, contralto, tenor y bajo—, y sigue los acordes, las duplicaciones, el cifrado de grados y las reglas de conducción de voces que el manual expone para el napolitano, las sextas aumentadas y la modulación enarmónica (§§ 91–100). Así se puede ver y escuchar cómo se mueve cada voz al llegar al acorde alterado y al resolverlo.
+
+## El bajo cifrado para tocar al piano
+
+La casilla **Ejercicio: solo el bajo cifrado** oculta las tres voces superiores y el análisis, y deja visible solo el bajo con sus cifras. Es el tipo de ejercicio de R. O. Morris en *Figured harmony at the keyboard*: leer el bajo cifrado y completar la armonía tocando en el teclado. Al desactivar la casilla aparece la realización escrita para comparar.
+
+**Qué es un bajo cifrado.** Viene del bajo continuo de los siglos XVII y XVIII: el compositor escribía solo la línea del bajo con números y alteraciones que indican los intervalos que se forman sobre ella, y el clavecinista u organista improvisaba los acordes a partir de esas cifras. Un 6 indica un acorde en primera inversión; 6/4, en segunda inversión; 7, un acorde de séptima; 6/5, 4/3 y 4/2, sus inversiones; una alteración sola se refiere a la 3ª. En esta herramienta las cifras del bajo van bajo el pentagrama de fa y, debajo de ellas, el análisis en grados romanos al estilo de Morales Quintana: el bajo cifrado dice qué notas tocar, y el análisis dice qué función cumple cada acorde en la tonalidad.
+
+## Detalle técnico
+
+### Contenido
+
+**48 frases de 16 compases**, ocho por grupo, cuatro en 4/4 y cuatro en 3/4:
 
 - **Napolitano** (N6, N en estado fundamental, N6/5, con V7, V6/5, VII°7 y I6/4 cadencial).
 - **Sexta italiana**, **sexta francesa** (F4/3 y F6♯/4 en tríada) y **sexta alemana** (incluida la alemana con 4ª doble aumentada), resolviendo en V, V7 o I6/4.
 - **Sextas aumentadas sobre el VII grado**, que resuelven en la tónica.
 - **Modulación enarmónica** (8 frases, ver tabla).
 
-Cada frase funciona como un ejercicio de *Figured harmony at the keyboard* de R. O. Morris: un bajo cifrado fija cada acorde y su inversión, y sobre él se escriben las otras tres voces. Las frases tienen antecedente de 8 compases con semicadencia, un centro con dominantes secundarias y un final con el acorde alterado y la cadencia. La soprano sube hacia un único punto más agudo (clímax) y luego baja a la tónica.
+Las frases tienen antecedente de 8 compases con semicadencia, un centro con dominantes secundarias y un final con el acorde alterado y la cadencia. La soprano sube hacia un único punto más agudo (clímax) y luego baja a la tónica.
 
 ### Modulaciones enarmónicas
 
@@ -44,7 +56,7 @@ Las modulaciones enarmónicas se basan en los procedimientos que expone Morales 
 | V7 = sexta alemana → tono de la sensible | 3/4 | 8 | si menor / si mayor | basado en p. 70 |
 | VII°7/V = VII°7 de mi (mi♭ → re♯) | 3/4 | 8 | mi menor | basado en p. 63 |
 
-## Aportes
+### Aportes
 
 - **Bajo cifrado al estilo de Morris** bajo el pentagrama, con alteraciones respecto de la armadura, y debajo el análisis en números romanos al estilo de Morales Quintana (2000).
 - **Modo ejercicio:** oculta soprano, contralto, tenor y análisis, y deja solo el bajo cifrado para realizarlo en papel o al teclado; luego se desactiva para comparar.
@@ -69,7 +81,7 @@ Las modulaciones enarmónicas se basan en los procedimientos que expone Morales 
 © 2026 Víctor Caces Riquelme. Todos los derechos reservados.
 Puedes ver y usar la herramienta en línea. No está permitido copiar, modificar ni redistribuir el código, los textos, las frases ni el diseño sin autorización escrita del autor.
 
-## Material de terceros
+## Referencias y material de terceros
 
 - **Referencia principal:** Morales Quintana, M. S. (2000). *Manual de armonía* (3.ª ed.). Universidad de Chile, Facultad de Artes, Departamento de Música y Sonología. Primera y segunda edición: Ediciones Musicales INTEM, 1989 y 1993. Acordes, cifrado, duplicaciones y reglas de los §§ 91–100 (pp. 60–70).
 - **Método de los ejercicios:** Morris, R. O. (1933). *Figured harmony at the keyboard* (Partes 1–2). Oxford University Press. Se imita el tipo de ejercicio; las frases son propias.
