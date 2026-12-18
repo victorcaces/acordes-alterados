@@ -9,7 +9,7 @@
 *Haz clic en la imagen para abrir la herramienta.*
 
 **Autor:** Víctor Caces Riquelme · victorcaces@gmail.com · Licenciado en Ciencias y Artes Musicales, PUCV (Chile)
-**Versión:** 4.5 (17-12-2026)
+**Versión:** 4.6 (18-12-2026)
 **Desarrollo:** con asistencia de Claude (Anthropic) en la programación.
 
 ## Qué es
@@ -60,8 +60,9 @@ Las modulaciones enarmónicas se basan en los procedimientos que expone Morales 
 1. Elige el modo (menor o mayor) y la frase.
 2. Elige la tonalidad en la fila de colores.
 3. Activa **Ejercicio** si quieres practicar con el bajo cifrado solo.
-4. Presiona **▶ Escuchar**, o toca un acorde para oírlo solo.
-5. Revisa la verificación de la conducción de voces bajo la partitura.
+4. Ajusta arriba de la partitura el timbre (coro, clavecín o piano), el tempo, las voces que suenan, las resoluciones y los adornos.
+5. Presiona **▶ Escuchar**, o toca un acorde para oírlo solo.
+6. Revisa la verificación de la conducción de voces bajo la partitura.
 
 ## Derechos
 

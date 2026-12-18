@@ -2,12 +2,12 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="version" content="4.5">
+<meta name="version" content="4.6">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cadencias alteradas</title>
-<meta name="claude:search" content="Herramienta de estudio de armonía: 48 frases de 16 compases a cuatro voces, en 4/4 y 3/4, escritas como ejercicios de bajo cifrado a la manera de R. O. Morris, con el napolitano, las sextas aumentadas italiana, francesa y alemana, las sextas sobre el VII grado y ocho modulaciones enarmónicas. Muestra cifrado del bajo y análisis en números romanos, tiene modo ejercicio, verifica la conducción de voces y transporta a las 30 tonalidades, según el Manual de armonía de María Soledad Morales Quintana (2000).">
+<meta name="claude:search" content="Herramienta de estudio de armonía: 48 frases de 16 compases a cuatro voces, en 4/4 y 3/4, escritas como ejercicios de bajo cifrado a la manera de R. O. Morris, con el napolitano, las sextas aumentadas italiana, francesa y alemana, las sextas sobre el VII grado y ocho modulaciones enarmónicas. Muestra cifrado del bajo y análisis en números romanos, tiene modo ejercicio, verifica la conducción de voces y transporta a las 30 tonalidades, según el Manual de armonía de María Soledad Morales Quintana (2000). La partitura tiene aspecto de libro impreso renacentista, en negro y rojo, con orlas de grabado.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=IM+Fell+English+SC&family=Libre+Franklin:wght@400;600;800&display=swap">
 <style>
 /* Instrumento de estudio hermano del Mandala modal: misma tipografía, mismos colores sinestésicos por tónica.
    La partitura es la imagen principal; controles arriba, verificación debajo. */
@@ -62,9 +62,32 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
   </section>
 
 <style>
-.sheet{background:#fff;color:#111;border-radius:14px;padding:14px 12px 8px;border:1px solid var(--line)}
-.sheet h2{font-size:clamp(22px,3vw,30px);font-weight:800;color:#111}
-.sheet .sub{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:6px 0 4px;font-size:15px;color:#444}
+.sheet{position:relative;color:#16130f;border-radius:2px;padding:30px 22px 38px;background:#f7f1e1;
+  border:3px solid #16130f;box-shadow:inset 0 0 0 4px #f7f1e1,inset 0 0 0 5px #a3201c,inset 0 0 0 9px #f7f1e1,inset 0 0 0 10px #16130f,0 16px 36px -22px rgba(20,12,4,.55)}
+.sheet::before{content:"";position:absolute;inset:12px;pointer-events:none;
+  background:
+   linear-gradient(90deg,#16130f 0 0) top/100% 0 no-repeat;
+  border-top:0;opacity:.0}
+.sheet::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.28;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .15 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+.sheet>*{position:relative;z-index:1}
+.orla{position:absolute;left:14px;right:14px;height:14px;z-index:0;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14'%3E%3Cpath d='M0 7h3M25 7h3' stroke='%2316130f' stroke-width='1.2'/%3E%3Cpath d='M14 1c3 0 6 3 6 6s-3 6-6 6-6-3-6-6 3-6 6-6z' fill='none' stroke='%2316130f' stroke-width='1.3'/%3E%3Ccircle cx='14' cy='7' r='2' fill='%23a3201c'/%3E%3Cpath d='M3 7q2.5-5 5 0M20 7q2.5 5 5 0' fill='none' stroke='%2316130f' stroke-width='1.1'/%3E%3C/svg%3E");background-repeat:repeat-x}
+.orla.t{top:13px}.orla.b{bottom:13px}
+.flor{position:absolute;width:26px;height:26px;z-index:0;pointer-events:none}
+.flor.a{top:6px;left:6px}.flor.b{top:6px;right:6px}.flor.c{bottom:6px;left:6px}.flor.d{bottom:6px;right:6px}
+.hd{display:flex;align-items:flex-start;gap:14px;margin-top:8px}
+.cap{flex:none;width:62px;height:62px;display:grid;place-items:center;background:#16130f;color:#f7f1e1;font:700 46px/1 "Cormorant Garamond",Georgia,serif;border:2px solid #16130f;box-shadow:inset 0 0 0 3px #f7f1e1,inset 0 0 0 5px #a3201c;
+  background-image:radial-gradient(circle at 20% 25%,rgba(247,241,225,.18) 0 2px,transparent 3px),radial-gradient(circle at 78% 70%,rgba(247,241,225,.18) 0 2px,transparent 3px),radial-gradient(circle at 70% 22%,rgba(163,32,28,.9) 0 2px,transparent 3px)}
+.sheet h2{font:700 clamp(26px,3.4vw,36px)/1.05 "Cormorant Garamond",Georgia,serif;color:#16130f}
+.sheet h2::first-letter{color:#a3201c}
+.sheet .sub{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:6px 0 4px;font:17px/1.3 "Cormorant Garamond",Georgia,serif;font-style:italic;color:#3a2f22}
+.sheet .tk{font-family:"Libre Franklin",sans-serif;font-style:normal;font-size:15px}
+.ctl.top{margin:10px 0 2px;padding:10px 0 4px;border-top:1px solid #16130f;box-shadow:0 -3px 0 -2px #a3201c}
+.ctl.top+.opt{padding-bottom:8px;margin-bottom:8px;border-bottom:1px solid #16130f}
+.com .comh{font:16px "IM Fell English SC",Georgia,serif!important;color:#a3201c!important;letter-spacing:.04em}
+.com p{font-family:"Cormorant Garamond",Georgia,serif;font-size:18px!important;line-height:1.5!important}
+#score .col.on{fill:rgba(163,32,28,.14)!important}
 .tk{display:inline-block;padding:1px 10px 3px;border-radius:9px;font-weight:800;box-shadow:inset 0 -2px 0 rgba(0,0,0,.18)}
 #score{overflow-x:auto;padding-bottom:4px}
 #score svg{display:block;height:auto}
@@ -89,18 +112,11 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
 .com{margin-top:10px;padding-top:12px;border-top:1px solid #e3e1dc;color:#222}.com p{margin:0;max-width:82ch;font-size:16px;line-height:1.6}.com .comh{font-size:13px;font-weight:700;color:#666;margin-bottom:4px}
 </style>
   <section class="sheet" aria-label="Partitura">
-    <h2 id="title">—</h2>
-    <div class="sub" id="sub"></div>
-    <div id="score" role="img" aria-label="Partitura a cuatro voces"></div>
-    <div class="leg" id="leg">
-      <span><i style="background:#e8590c"></i>sexta aumentada</span>
-      <span><i style="background:#1c7ed6"></i>tritono de la dominante</span>
-      <span><i style="background:#7048e8"></i>napolitano</span>
-      <span><i style="background:repeating-linear-gradient(90deg,#d1202f 0 4px,transparent 4px 7px)"></i>quintas de Mozart</span>
-      <span><i style="background:#2b7a3d"></i>notas de adorno</span>
-      <span style="color:#777">Toca un acorde para oírlo solo</span>
-    </div>
-    <div class="ctl">
+    <div class="orla t" aria-hidden="true"></div><div class="orla b" aria-hidden="true"></div>
+    <svg class="flor a" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2l3 7 7 4-7 4-3 7-3-7-7-4 7-4z" fill="#16130f"/><circle cx="13" cy="13" r="3" fill="#a3201c"/></svg><svg class="flor b" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2l3 7 7 4-7 4-3 7-3-7-7-4 7-4z" fill="#16130f"/><circle cx="13" cy="13" r="3" fill="#a3201c"/></svg><svg class="flor c" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2l3 7 7 4-7 4-3 7-3-7-7-4 7-4z" fill="#16130f"/><circle cx="13" cy="13" r="3" fill="#a3201c"/></svg><svg class="flor d" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2l3 7 7 4-7 4-3 7-3-7-7-4 7-4z" fill="#16130f"/><circle cx="13" cy="13" r="3" fill="#a3201c"/></svg>
+    <div class="hd"><span class="cap" id="cap" aria-hidden="true">N</span><div style="flex:1"><h2 id="title">—</h2>
+    <div class="sub" id="sub"></div></div></div>
+    <div class="ctl top">
       <button type="button" class="play" id="play" aria-pressed="false">▶ Escuchar</button>
       <div class="seg" id="tim" role="group" aria-label="Timbre"><button type="button" data-t="coro">Coro</button><button type="button" data-t="clave">Clavecín</button><button type="button" data-t="piano">Piano</button></div>
       <label class="tempo">Tempo <input type="range" id="tempo" min="30" max="96" step="2"><span id="tv"></span></label>
@@ -112,6 +128,15 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
       <label class="chk"><input type="checkbox" id="orn"> Adornos en la soprano</label>
       <label class="chk"><input type="checkbox" id="ex"> Ejercicio: solo el bajo cifrado</label>
       <button type="button" class="ver" id="ver">↻ Otra realización</button><span class="vtag" id="vtag"></span>
+    </div>
+    <div id="score" role="img" aria-label="Partitura a cuatro voces"></div>
+    <div class="leg" id="leg">
+      <span><i style="background:#e8590c"></i>sexta aumentada</span>
+      <span><i style="background:#1c7ed6"></i>tritono de la dominante</span>
+      <span><i style="background:#7048e8"></i>napolitano</span>
+      <span><i style="background:repeating-linear-gradient(90deg,#d1202f 0 4px,transparent 4px 7px)"></i>quintas de Mozart</span>
+      <span><i style="background:#2b7a3d"></i>notas de adorno</span>
+      <span style="color:#777">Toca un acorde para oírlo solo</span>
     </div>
     <div class="com"><p class="comh" id="comh">Comentario</p><p id="com"></p></div>
   </section>
@@ -155,7 +180,7 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
       <p class="foot">Notación: <a href="https://github.com/0xfe/vexflow">VexFlow</a> 4.2.3, de Mohit Muthanna Cheppudira y colaboradores (licencia MIT). Piano: muestras de <a href="https://sfzinstruments.github.io/pianos/salamander">Salamander Grand Piano V3</a>, de Alexander Holm, licencia <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>; recortadas y convertidas a mono (las mismas del Mandala modal). Coro y clavecín se sintetizan en el navegador: formantes de vocal «a» por cuerda, y cuerda pulsada por el método de Karplus y Strong (1983, <i>Computer Music Journal</i>, 7(2), 43–55).</p>
       <p class="foot">Desarrollo: Víctor Caces Riquelme, con asistencia de Claude (Anthropic) en la programación.</p>
     </details>
-    <p class="credit">Cadencias alteradas <b>v4.5</b> (17-12-2026) · Creado por <b>Víctor Caces Riquelme</b> · <a href="mailto:victorcaces@gmail.com">victorcaces@gmail.com</a> · Licenciado en Ciencias y Artes Musicales, PUCV (Chile)</p>
+    <p class="credit">Cadencias alteradas <b>v4.6</b> (18-12-2026) · Creado por <b>Víctor Caces Riquelme</b> · <a href="mailto:victorcaces@gmail.com">victorcaces@gmail.com</a> · Licenciado en Ciencias y Artes Musicales, PUCV (Chile)</p>
   </section>
 </main>
 
@@ -689,6 +714,7 @@ function update() {
   CHK = ENG.check(CAD);
   const t = CAD.t, c = col(S.key, S.mode === 'min'), kt = kTxt(S.key);
   $('#title').textContent = S.mode === 'maj' && t.nMaj ? t.nMaj : t.n;
+  $('#cap').textContent = $('#title').textContent.trim()[0];
   $('#sub').innerHTML = `<span class="tk" style="background:${c.bg};color:${c.fg}">${S.mode === 'min' ? kt.toLowerCase() + ' menor' : kt + ' mayor'}</span><span>${t.g}</span><span>${t.p ? `Basado en Morales Quintana (2000), p. ${t.p}, y en Morris (1933)` : ''}</span>`;
   $('#com').textContent = (S.mode === 'maj' && t.comMaj ? t.comMaj : t.com) + (CAD.tag === 'original' ? '' : ' (El comentario describe la primera versión. Esta realización conserva los grados, los enlaces citados y las modulaciones; cambia la soprano —con notas de paso y bordaduras si los adornos están activados—, puede cambiar el compás del clímax y, en algunos acordes que no son de cadencia, la inversión, por lo que el bajo cifrado también puede variar.)');
   $('#comh').textContent = `Comentario · ${CAD.bars.length} compases`;
