@@ -2,10 +2,10 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="version" content="4.7">
+<meta name="version" content="4.8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cadencias alteradas</title>
-<meta name="claude:search" content="Herramienta para estudiar en contexto el acorde napolitano, las sextas aumentadas y la modulación enarmónica: 48 frases a cuatro voces de 16 compases con las voces completas, según el Manual de armonía de Morales Quintana, transportables a las 30 tonalidades y con audio de coro, clavecín o piano. Un modo ejercicio deja solo el bajo cifrado para tocarlo al teclado, como en los ejercicios de R. O. Morris. La partitura tiene aspecto de libro impreso renacentista, en negro y rojo.">
+<meta name="claude:search" content="Herramienta para estudiar en contexto el acorde napolitano, las sextas aumentadas y la modulación enarmónica: 48 frases a cuatro voces de 16 compases con las voces completas, según el Manual de armonía de Morales Quintana, transportables a las 30 tonalidades y con audio de coro, clavecín o piano. Un modo ejercicio deja solo el bajo cifrado (bajo continuo) o el bajo cifrado y la soprano (como en los ejercicios de R. O. Morris) para tocarlo al teclado. La partitura tiene aspecto de libro impreso renacentista, en negro y rojo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=IM+Fell+English+SC&family=Libre+Franklin:wght@400;600;800&display=swap">
 <style>
@@ -105,6 +105,11 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
 .vx button{min-width:44px;font-weight:800}
 .vx button[aria-pressed=false]{opacity:.38;text-decoration:line-through}
 .opt{display:flex;flex-wrap:wrap;gap:0 18px;color:#111;align-items:center}
+.qhelp{min-height:44px;padding:0 6px;border:0;background:transparent;color:#a3201c;font-weight:700;text-decoration:underline;cursor:pointer;font-size:15px}
+.exk[aria-disabled=true]{opacity:.4;pointer-events:none}
+.exhelp{margin:6px 0 10px;padding:12px 16px;border:1px solid #c9b98f;border-left:4px solid #a3201c;background:#fffaf0;color:#1a1714;font-size:15px;line-height:1.5}
+.exhelp p{margin:.35em 0;max-width:80ch}
+.opt .seg{border-color:#d4d1cb;margin:4px 0}.opt .seg button{color:#111;min-height:40px;padding:0 12px}.opt .seg button[aria-pressed=true]{background:#151515;color:#fff}
 .ver{min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid #151515;background:#fff;color:#111;font-weight:700;cursor:pointer}.vtag{font-size:14px;color:#555}
 .astat{font-size:13px;color:#666}
 .leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:#444;margin:4px 0 0}
@@ -124,10 +129,19 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
       <span class="astat" id="astat" aria-live="polite"></span>
     </div>
     <div class="opt">
-      <label class="chk"><input type="checkbox" id="res"> Mostrar resoluciones</label>
       <label class="chk"><input type="checkbox" id="orn"> Adornos en la soprano</label>
-      <label class="chk"><input type="checkbox" id="ex"> Ejercicio: solo el bajo cifrado</label>
+      <label class="chk"><input type="checkbox" id="ex"> Ejercicio</label>
+      <div class="seg exk" id="exk" role="group" aria-label="Tipo de ejercicio"><button type="button" data-k="cont">Bajo continuo</button><button type="button" data-k="morris">Bajo y soprano (Morris)</button></div>
+      <button type="button" class="qhelp" id="exq" aria-expanded="false" aria-controls="exhelp">¿Qué es esto?</button>
+      <label class="chk"><input type="checkbox" id="res"> Mostrar resoluciones</label>
+      <div class="seg ann" id="ann" role="group" aria-label="Bajo el pentagrama"><button type="button" data-a="fig">Bajo cifrado</button><button type="button" data-a="deg">Grados</button><button type="button" data-a="both">Ambos</button></div>
       <button type="button" class="ver" id="ver">↻ Otra realización</button><span class="vtag" id="vtag"></span>
+    </div>
+    <div class="exhelp" id="exhelp" hidden>
+      <p><b>Ejercicio.</b> Oculta parte de la partitura para que completes tú las voces, en papel o tocando al piano. Al desmarcarlo vuelve la versión escrita, para comparar.</p>
+      <p><b>Bajo continuo.</b> Queda solo el bajo con sus números y tú tocas las otras tres voces. Así acompañaban los tecladistas en la música barroca: leían una línea de bajo con números y armaban los acordes sobre ella.</p>
+      <p><b>Bajo y soprano (Morris).</b> Quedan el bajo cifrado y la melodía de la soprano, y tú completas contralto y tenor. Es el tipo de ejercicio de R. O. Morris en <i>Figured harmony at the keyboard</i>.</p>
+      <p><b>Bajo cifrado, grados o ambos.</b> Los números del bajo dicen qué intervalos tocar sobre cada nota: sin número, acorde en estado fundamental; 6, primera inversión; 6/4, segunda inversión; 7, acorde de séptima; 6/5, 4/3 y 4/2, sus inversiones; una alteración sola (♯, ♭, ♮) se refiere a la 3ª. Los grados (I, IV, V…) dicen qué función cumple cada acorde en la tonalidad. En un ejercicio, mostrar los grados es una ayuda.</p>
     </div>
     <div id="score" role="img" aria-label="Partitura a cuatro voces"></div>
     <div class="leg" id="leg">
@@ -167,16 +181,16 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
 </style>
   <section class="box about" aria-label="Sobre esta herramienta">
     <h2>Sobre esta herramienta</h2>
-    <p><b>Las cadencias completas.</b> El centro de la herramienta es el <i>Manual de armonía</i> de María Soledad Morales Quintana. Cada frase muestra la cadencia completa, con sus cuatro voces escritas —soprano, contralto, tenor y bajo—, y sigue los acordes, las duplicaciones, el cifrado de grados y las reglas de conducción de voces que el manual expone para el napolitano, las sextas aumentadas y la modulación enarmónica (§§ 91–100). Así se puede ver y escuchar cómo se mueve cada voz al llegar al acorde alterado y al resolverlo.</p>
-    <p><b>El bajo cifrado para tocar al piano.</b> La casilla <b>Ejercicio: solo el bajo cifrado</b> oculta las tres voces superiores y el análisis, y deja visible solo el bajo con sus cifras. Es el tipo de ejercicio de R. O. Morris en <i>Figured harmony at the keyboard</i>: leer el bajo cifrado y completar la armonía tocando en el teclado. Al desactivar la casilla aparece la realización escrita para comparar.</p>
-    <p><b>Qué es un bajo cifrado.</b> Viene del bajo continuo de los siglos XVII y XVIII: el compositor escribía solo la línea del bajo con números y alteraciones que indican los intervalos que se forman sobre ella, y el clavecinista u organista improvisaba los acordes a partir de esas cifras. Un 6 indica un acorde en primera inversión; 6/4, en segunda inversión; 7, un acorde de séptima; 6/5, 4/3 y 4/2, sus inversiones; una alteración sola se refiere a la 3ª. En esta herramienta las cifras del bajo van bajo el pentagrama de fa y, debajo de ellas, el análisis en grados romanos al estilo de Morales Quintana: el bajo cifrado dice qué notas tocar, y el análisis dice qué función cumple cada acorde en la tonalidad.</p>
+    <p><b>Las cadencias completas.</b> La base de la herramienta es el <i>Manual de armonía</i> de María Soledad Morales Quintana. Cada ejercicio muestra la cadencia entera, con las cuatro voces escritas, para ver y escuchar cómo llega cada voz al acorde alterado y cómo sale de él. Los acordes y su forma de enlazarlos siguen los capítulos del manual sobre el napolitano, las sextas aumentadas y la modulación enarmónica (pp. 60–70).</p>
+    <p><b>El bajo cifrado para tocar al piano.</b> Al marcar <b>Ejercicio</b> se oculta parte de la partitura para practicar en el teclado. En <b>Bajo continuo</b> queda solo el bajo con sus números y se tocan las otras tres voces. En <b>Bajo y soprano (Morris)</b> quedan el bajo cifrado y la melodía, y se completan contralto y tenor, como en los ejercicios de R. O. Morris en <i>Figured harmony at the keyboard</i>. Al desmarcar la casilla reaparece la versión escrita, para comparar.</p>
+    <p><b>Qué es un bajo cifrado.</b> Es la forma en que se escribía el bajo continuo en la música barroca: una sola línea de bajo con números. Los números indican qué intervalos tocar sobre cada nota del bajo, y quien acompañaba armaba los acordes a partir de ellos. En la herramienta, esos números van bajo el bajo y, debajo de ellos, el análisis en grados, que indica qué función cumple cada acorde en la tonalidad. Se puede elegir ver el bajo cifrado, los grados o ambos.</p>
   </section>
 <style>.about h2{font:700 24px/1.1 "Cormorant Garamond",Georgia,serif;margin-bottom:6px}.about p{max-width:80ch;margin:.5em 0;font-size:16px}</style>
   <section class="box">
     <details class="more"><summary>Detalle técnico y referencias</summary>
       <p class="foot">Contenido: 48 frases de 16 compases, ocho por grupo —napolitano, sexta italiana, francesa, alemana, sextas sobre el VII grado y modulación enarmónica—, cuatro en 4/4 y cuatro en 3/4. Cada frase tiene un antecedente de 8 compases con semicadencia (en las modulaciones, el cambio de tono llega en los c. 7–8), un centro con dominantes secundarias y un final con el acorde alterado y la cadencia. Los acordes alterados y las reglas de conducción siguen a Morales Quintana (2000): napolitano y napolitano con 7ª (§§ 91–92, pp. 60–62), sextas aumentadas (§§ 97–98, pp. 66–68), sextas sobre el VII grado (§ 99, p. 69) y modulación enarmónica por la tríada aumentada, la séptima disminuida y la equivalencia sexta alemana = V7 (§§ 93, 94 y 100, pp. 62–64 y 70).</p>
       <p class="foot">Cómo se escribieron: el bajo cifrado de cada frase se planificó a mano. Las cuatro voces las calculó un programa que recorre todas las disposiciones posibles acorde por acorde y elige la de menor movimiento que cumple las reglas del verificador (sin paralelas ni intervalos aumentados, sensibles y séptimas resueltas, sextas aumentadas que abren a la octava, duplicaciones de Morales Quintana). La soprano se elige a la vez: la línea sube hacia un único punto más agudo (clímax), alrededor del compás 10 a 12, y baja hacia la tónica, con saltos solo cuando los compensa un movimiento por grado en dirección contraria. Las 288 realizaciones (48 frases × 2 modos × 3 versiones) se revisaron con el verificador de esta página en todas las tonalidades habilitadas, sin errores de conducción.</p>
-      <p class="foot">Cifrado: bajo el pentagrama de fa están las cifras del bajo (intervalos sobre el bajo; un sostenido, bemol o becuadro va junto al número de la nota alterada respecto de la armadura, y una alteración sola se refiere a la 3ª). Debajo, el análisis en números romanos al estilo de Morales Quintana (2000): ø = semidisminuido, ° = disminuido, «/IV» = dominante secundaria hacia ese grado; en mayor, los acordes tomados del menor llevan ♭ o minúscula. El modo ejercicio oculta soprano, contralto, tenor y el análisis, y deja solo el bajo cifrado para realizarlo en papel o al teclado.</p>
+      <p class="foot">Cifrado: bajo el pentagrama de fa están las cifras del bajo (intervalos sobre el bajo; un sostenido, bemol o becuadro va junto al número de la nota alterada respecto de la armadura, y una alteración sola se refiere a la 3ª). Debajo, el análisis en números romanos al estilo de Morales Quintana (2000): ø = semidisminuido, ° = disminuido, «/IV» = dominante secundaria hacia ese grado; en mayor, los acordes tomados del menor llevan ♭ o minúscula. La casilla Ejercicio tiene dos modos: bajo continuo (queda solo el bajo cifrado) y bajo y soprano, al modo de Morris (quedan el bajo cifrado y la soprano). Bajo el pentagrama se puede mostrar el bajo cifrado, los grados o ambos.</p>
       <p class="foot">Modulaciones enarmónicas: se basan en los procedimientos que expone Morales Quintana (2000, pp. 62–64 y 70): la tríada aumentada (§ 93), el acorde de séptima disminuida (§ 94) y la equivalencia entre la sexta alemana y el V7 (§ 100). Sobre esa base, y siguiendo el formato de bajo cifrado de Morris (1933), cada frase desarrolla la modulación en 16 compases, sumando funciones transitorias y otros cifrados. El acorde que después servirá de pivote suena primero (c. 3–4) con su función normal en el tono principal, para que el oído lo conozca. En los c. 5–7 la tónica principal no vuelve en estado fundamental (cadencias rotas, dominantes secundarias, tónica en primera inversión). En 4/4 el pivote dura una blanca en el c. 7; en 3/4 ocupa el c. 7 completo y llega en el tiempo fuerte, para que el acento métrico predomine sobre el cambio de tono. Se escribe con la ortografía de los ejemplos del libro (pp. 64 y 70): las voces que no cambian de nombre mantienen su nota y solo la que cambia se divide en dos figuras ligadas (por ejemplo, fa♯ ligado a sol♭). Luego resuelve en el I6/4 cadencial o en el VI del tono nuevo, no en su tónica (salvo la tríada aumentada, cuya sensible en el bajo obliga a ir a la tónica, que pasa sin cadencia). La tónica nueva en estado fundamental llega hacia el c. 11–12, y los c. 13–16 la confirman. La armadura se mantiene y el tono nuevo se escribe con alteraciones. Donde el tono de destino sería teórico, el botón de esa tonalidad aparece desactivado.</p>
       <p class="foot">Citas de Morales Quintana (2000): las frases son propias y se basan en los acordes, reglas y ejemplos del libro; el encabezado indica la página en que se basa cada grupo. Solo cuando un enlace tiene en cada voz las mismas notas que un ejemplo del libro (aunque cambie la figura rítmica) el comentario lo da como cita textual, con compases y página. Si en un modo cambian notas o grados, el comentario dice «se basa en».</p>
       <p class="foot">Realizaciones: cada frase y modo tiene tres versiones. Las dos primeras llevan en la soprano notas de paso y bordaduras en negra entre acordes en blanca; esas notas no son acordes y no llevan cifrado, y se aceptan solo si no producen paralelas, cruces ni intervalos aumentados. La tercera es la realización a cuatro voces sin adornos (en las modulaciones conserva las notas de paso alrededor del pivote). Las versiones cambian la soprano y pueden cambiar la inversión de acordes que no son de cadencia.</p>
@@ -187,7 +201,7 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
       <p class="foot">Notación: <a href="https://github.com/0xfe/vexflow">VexFlow</a> 4.2.3, de Mohit Muthanna Cheppudira y colaboradores (licencia MIT). Piano: muestras de <a href="https://sfzinstruments.github.io/pianos/salamander">Salamander Grand Piano V3</a>, de Alexander Holm, licencia <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>; recortadas y convertidas a mono (las mismas del Mandala modal). Coro y clavecín se sintetizan en el navegador: formantes de vocal «a» por cuerda, y cuerda pulsada por el método de Karplus y Strong (1983, <i>Computer Music Journal</i>, 7(2), 43–55).</p>
       <p class="foot">Desarrollo: Víctor Caces Riquelme, con asistencia de Claude (Anthropic) en la programación.</p>
     </details>
-    <p class="credit">Cadencias alteradas <b>v4.7</b> (18-12-2026) · Creado por <b>Víctor Caces Riquelme</b> · <a href="mailto:victorcaces@gmail.com">victorcaces@gmail.com</a> · Licenciado en Ciencias y Artes Musicales, PUCV (Chile)</p>
+    <p class="credit">Cadencias alteradas <b>v4.8</b> (18-12-2026) · Creado por <b>Víctor Caces Riquelme</b> · <a href="mailto:victorcaces@gmail.com">victorcaces@gmail.com</a> · Licenciado en Ciencias y Artes Musicales, PUCV (Chile)</p>
   </section>
 </main>
 
@@ -432,7 +446,7 @@ function col(key, minor) { const L = key[0], a = key.includes('#') ? 1 : key.inc
 
 // ---- estado ----
 const ORDER = { maj: ['Cb', 'Gb', 'Db', 'Ab', 'Eb', 'Bb', 'F', 'C', 'G', 'D', 'A', 'E', 'B', 'F#', 'C#'], min: ['Ab', 'Eb', 'Bb', 'F', 'C', 'G', 'D', 'A', 'E', 'B', 'F#', 'C#', 'G#', 'D#', 'A#'] };
-let S = { mode: 'min', key: 'C', tid: 'n-1', res: true, orn: true, ex: false, ver: 0, tim: 'coro', tempo: 56, on: [1, 1, 1, 1] };
+let S = { mode: 'min', key: 'C', tid: 'n-1', res: true, orn: true, ex: false, exk: 'cont', ann: 'both', ver: 0, tim: 'coro', tempo: 56, on: [1, 1, 1, 1] };
 try { Object.assign(S, JSON.parse(localStorage.getItem('cadencias-v4') || '{}')) } catch (e) {}
 const save = () => { try { localStorage.setItem('cadencias-v4', JSON.stringify(S)) } catch (e) {} };
 let CAD = null, CHK = [], COLS = [];
@@ -471,7 +485,13 @@ const step = d => { const o = [...sel.options], i = o.findIndex(x => x.value ===
 $('#prev').onclick = () => step(-1); $('#next').onclick = () => step(1);
 $('#res').checked = S.res; $('#orn').checked = S.orn;
 $('#orn').onchange = e => { S.orn = e.target.checked; stopAll(); renderScore(); save() };
-$('#ex').checked = S.ex; $('#ex').onchange = e => { S.ex = e.target.checked; renderScore(); save() };
+$('#ex').onchange = e => { S.ex = e.target.checked; markEx(); renderScore(); save() };
+const markEx = () => { $('#ex').checked = S.ex; $('#exk').setAttribute('aria-disabled', !S.ex); $('#exk').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === S.exk)) };
+$('#exk').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; S.exk = b.dataset.k; markEx(); save(); renderScore() });
+$('#exq').onclick = () => { const h = $('#exhelp'); h.hidden = !h.hidden; $('#exq').setAttribute('aria-expanded', !h.hidden) };
+const markAnn = () => $('#ann').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.a === S.ann));
+$('#ann').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; S.ann = b.dataset.a; markAnn(); save(); renderScore() });
+markEx(); markAnn();
 $('#ver').onclick = () => { S.ver = (S.ver + 1) % (CAD ? CAD.nver : 1); update() };
 $('#res').onchange = e => { S.res = e.target.checked; renderScore() ; save() };
 const timBox = $('#tim');
@@ -556,6 +576,7 @@ function renderScore() {
   const bg = document.createElementNS(NS, 'g'); svg.appendChild(bg);
   const T = (x, y, s, o = {}) => { const t = document.createElementNS(NS, 'text'); t.setAttribute('x', x); t.setAttribute('y', y); t.setAttribute('font-family', 'Libre Franklin, sans-serif');
     t.setAttribute('font-size', o.fs || 12); t.setAttribute('font-weight', o.fw || 600); t.setAttribute('fill', o.c || '#888'); if (o.a) t.setAttribute('text-anchor', o.a); t.textContent = s; svg.appendChild(t); return t };
+  const HIDE = v => S.ex && (v === 1 || v === 2 || (v === 3 && S.exk !== 'morris'));
   const marks = {};
   if (S.res) CHK.filter(c => c.vs && RCOL[c.rule]).forEach(c => c.vs.forEach(v => { marks[c.i + '_' + v] = RCOL[c.rule]; marks[(c.i + 1) + '_' + v] = marks[(c.i + 1) + '_' + v] || RCOL[c.rule] }));
   const NOTES = [], SYS = [], SOP = [], LAST = [];
@@ -580,14 +601,14 @@ function renderScore() {
           (NOTES[ci] = NOTES[ci] || []); SYS[ci] = si;
           if (HELD(ci, v)) { NOTES[ci][v] = NOTES[ci - 1][v]; return }
           const [duv, Bv] = durV(v);
-          if (S.ex && v > 0) { const g = new VF.GhostNote({ duration: duv }); v4[v].push(g); NOTES[ci][v] = g; return }
+          if (HIDE(v)) { const g = new VF.GhostNote({ duration: duv }); v4[v].push(g); NOTES[ci][v] = g; return }
           const sn = new VF.StaveNote({ keys: [vk(c.n[v])], duration: duv, clef, stem_direction: st, auto_stem: false });
           if (Bv.dot) VF.Dot.buildAndAttach([sn], { all: true });
           const mc = marks[ci + '_' + v]; if (mc && !S.ex) sn.setKeyStyle(0, { fillStyle: mc, strokeStyle: mc });
           v4[v].push(sn); NOTES[ci][v] = sn;
         });
         if (HELD(ci, 3)) { NOTES[ci][3] = NOTES[ci - 1][3]; return }
-        if (S.ex) { const g = new VF.GhostNote({ duration: durV(3)[0] }); v4[3].push(g); NOTES[ci][3] = g; return }
+        if (HIDE(3)) { const g = new VF.GhostNote({ duration: durV(3)[0] }); v4[3].push(g); NOTES[ci][3] = g; return }
         // soprano con sus figuras: notas de paso, bordaduras y ligaduras
         const ev = c.tieAll && HELD(ci + 1, 3) ? [{ p: c.n[3], d: dd + ch[ci + 1].d }] : S.orn ? c.ev : [{ p: c.n[3], d: dd, tie: c.tieAll ? 1 : 0 }], tri = [];
         ev.forEach((e, k) => {
@@ -595,8 +616,8 @@ function renderScore() {
           const sn = e.p ? new VF.StaveNote({ keys: [vk(e.p)], duration: d2, clef: 'treble', stem_direction: 1, auto_stem: false })
             : new VF.StaveNote({ keys: ['b/4'], duration: d2 + 'r', clef: 'treble' });
           if (base.dot) VF.Dot.buildAndAttach([sn], { all: true });
-          if (k === 0) { const mc = marks[ci + '_3']; if (mc && e.p) sn.setKeyStyle(0, { fillStyle: mc, strokeStyle: mc }) }
-          if (e.k && e.p && S.res) sn.setKeyStyle(0, { fillStyle: '#2b7a3d', strokeStyle: '#2b7a3d' });
+          if (k === 0) { const mc = marks[ci + '_3']; if (mc && e.p && !S.ex) sn.setKeyStyle(0, { fillStyle: mc, strokeStyle: mc }) }
+          if (e.k && e.p && S.res && !S.ex) sn.setKeyStyle(0, { fillStyle: '#2b7a3d', strokeStyle: '#2b7a3d' });
           v4[3].push(sn); SOP.push({ sn, e, ci, si });
           if (k === 0) NOTES[ci][3] = sn;
           if (e.p) (LAST[ci] = sn);
@@ -605,9 +626,9 @@ function renderScore() {
         if (tri.length === 3) tups.push(new VF.Tuplet(tri, { num_notes: 3, notes_occupied: 2, ratioed: false, bracketed: true }));
       });
       const V = v4.map(ns => new VF.Voice({ num_beats: TS, beat_value: 4 }).setStrict(false).addTickables(ns));
-      if (S.ex) VF.Accidental.applyAccidentals([V[0]], keySpec());
+      if (S.ex) { VF.Accidental.applyAccidentals([V[0]], keySpec()); if (!HIDE(3)) VF.Accidental.applyAccidentals([V[3]], keySpec()) }
       else { VF.Accidental.applyAccidentals([V[3], V[2]], keySpec()); VF.Accidental.applyAccidentals([V[1], V[0]], keySpec()) }
-      const beams = S.ex ? [] : VF.Beam.generateBeams(v4[3], { stem_direction: 1, groups: [new VF.Fraction(1, 4)] });
+      const beams = HIDE(3) ? [] : VF.Beam.generateBeams(v4[3], { stem_direction: 1, groups: [new VF.Fraction(1, 4)] });
       const f = new VF.Formatter(); f.joinVoices([V[3], V[2]]); f.joinVoices([V[1], V[0]]);
       const sx = Math.max(sT.getNoteStartX(), sB.getNoteStartX()); sT.setNoteStartX(sx); sB.setNoteStartX(sx);
       f.format([V[3], V[2], V[1], V[0]], x + w - sx - 22);
@@ -618,10 +639,11 @@ function renderScore() {
     s.forEach(({ b: bar }) => bar.forEach(ci => { const c = ch[ci], vv = [0, 1, 2, 3].find(v => !HELD(ci, v)), n = NOTES[ci][vv === undefined ? 0 : vv],
       cx = n.getNoteHeadBeginX ? (n.getNoteHeadBeginX() + n.getNoteHeadEndX()) / 2 : n.getAbsoluteX() + 6;
       COLS[ci] = cx;
-      figDraw(svg, cx, yBot + 46, figsOf(c, KS));
-      if (S.ex) return;
-      fig(svg, cx, yBot + 100, c.lab, '#111');
-      if (c.piv && c.lab2) fig(svg, cx, yBot + 120, c.lab2, '#c92a2a');
+      if (S.ann !== 'deg') figDraw(svg, cx, yBot + 46, figsOf(c, KS));
+      if (S.ann === 'fig') return;
+      const gy = S.ann === 'deg' ? yBot + 56 : yBot + 100;
+      fig(svg, cx, gy, c.lab, '#111');
+      if (c.piv && c.lab2) fig(svg, cx, gy + 20, c.lab2, '#c92a2a');
       const kx = Math.min(cx, W - 70);
       if (c.enh || c.piv) T(kx, yT + 12, `= ${c.enhLab || 'V7'} de ${tTxt(c.tonic)} ${c.km === 'min' ? 'menor' : 'mayor'}`, { c: '#7a1720', fw: 800, a: 'middle' });
       else if (c.km) T(kx, yT + 12, `${tTxt(c.rkey)} ${c.km === 'min' ? 'menor' : 'mayor'}`, { c: '#7a1720', fw: 800, a: 'middle' });

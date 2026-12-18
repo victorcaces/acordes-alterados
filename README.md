@@ -9,18 +9,18 @@ Herramienta para estudiar en contexto los acordes alterados de la armonía tonal
 *Haz clic en la imagen para abrir la herramienta.*
 
 **Autor:** Víctor Caces Riquelme · victorcaces@gmail.com · Licenciado en Ciencias y Artes Musicales, PUCV (Chile)
-**Versión:** 4.7 (18-12-2026)
+**Versión:** 4.8 (18-12-2026)
 **Desarrollo:** con asistencia de Claude (Anthropic) en la programación.
 
 ## Las cadencias completas
 
-El centro de la herramienta es el *Manual de armonía* de María Soledad Morales Quintana. Cada frase muestra la cadencia completa, con sus cuatro voces escritas —soprano, contralto, tenor y bajo—, y sigue los acordes, las duplicaciones, el cifrado de grados y las reglas de conducción de voces que el manual expone para el napolitano, las sextas aumentadas y la modulación enarmónica (§§ 91–100). Así se puede ver y escuchar cómo se mueve cada voz al llegar al acorde alterado y al resolverlo.
+La base de la herramienta es el *Manual de armonía* de María Soledad Morales Quintana. Cada ejercicio muestra la cadencia entera, con las cuatro voces escritas, para ver y escuchar cómo llega cada voz al acorde alterado y cómo sale de él. Los acordes y su forma de enlazarlos siguen los capítulos del manual sobre el napolitano, las sextas aumentadas y la modulación enarmónica (pp. 60–70).
 
 ## El bajo cifrado para tocar al piano
 
-La casilla **Ejercicio: solo el bajo cifrado** oculta las tres voces superiores y el análisis, y deja visible solo el bajo con sus cifras. Es el tipo de ejercicio de R. O. Morris en *Figured harmony at the keyboard*: leer el bajo cifrado y completar la armonía tocando en el teclado. Al desactivar la casilla aparece la realización escrita para comparar.
+Al marcar **Ejercicio** se oculta parte de la partitura para practicar en el teclado. En **Bajo continuo** queda solo el bajo con sus números y se tocan las otras tres voces. En **Bajo y soprano (Morris)** quedan el bajo cifrado y la melodía, y se completan contralto y tenor, como en los ejercicios de R. O. Morris en *Figured harmony at the keyboard*. Al desmarcar la casilla reaparece la versión escrita, para comparar. El botón **¿Qué es esto?** abre una explicación breve para quien empieza.
 
-**Qué es un bajo cifrado.** Viene del bajo continuo de los siglos XVII y XVIII: el compositor escribía solo la línea del bajo con números y alteraciones que indican los intervalos que se forman sobre ella, y el clavecinista u organista improvisaba los acordes a partir de esas cifras. Un 6 indica un acorde en primera inversión; 6/4, en segunda inversión; 7, un acorde de séptima; 6/5, 4/3 y 4/2, sus inversiones; una alteración sola se refiere a la 3ª. En esta herramienta las cifras del bajo van bajo el pentagrama de fa y, debajo de ellas, el análisis en grados romanos al estilo de Morales Quintana: el bajo cifrado dice qué notas tocar, y el análisis dice qué función cumple cada acorde en la tonalidad.
+**Qué es un bajo cifrado.** Es la forma en que se escribía el bajo continuo en la música barroca: una sola línea de bajo con números. Los números indican qué intervalos tocar sobre cada nota del bajo, y quien acompañaba armaba los acordes a partir de ellos. En la herramienta, esos números van bajo el bajo y, debajo de ellos, el análisis en grados, que indica qué función cumple cada acorde en la tonalidad. Se puede elegir ver el bajo cifrado, los grados o ambos.
 
 ## Detalle técnico
 
@@ -59,7 +59,7 @@ Las modulaciones enarmónicas se basan en los procedimientos que expone Morales 
 ### Aportes
 
 - **Bajo cifrado al estilo de Morris** bajo el pentagrama, con alteraciones respecto de la armadura, y debajo el análisis en números romanos al estilo de Morales Quintana (2000).
-- **Modo ejercicio:** oculta soprano, contralto, tenor y análisis, y deja solo el bajo cifrado para realizarlo en papel o al teclado; luego se desactiva para comparar.
+- **Modo ejercicio** en dos variantes: bajo continuo (solo el bajo cifrado) y bajo y soprano, al modo de Morris (se completan contralto y tenor). Bajo el pentagrama se elige bajo cifrado, grados o ambos. Al desactivarlo vuelve la realización escrita para comparar.
 - **Conducción de voces verificada:** quintas y octavas paralelas, saltos, intervalos aumentados, duplicaciones, sensibles, séptimas, sextas aumentadas y ♭2. Las 288 realizaciones (48 frases × 2 modos × 3 versiones) se revisaron en todas las tonalidades habilitadas sin errores de conducción. En algunas tonalidades una voz queda uno o dos semitonos fuera del registro habitual; la página lo muestra como aviso.
 - **Transporte correcto a las 30 tonalidades:** por intervalo, con la ortografía correcta (la sexta aumentada de do es la♭–fa♯) y dobles alteraciones donde corresponden. Las tonalidades cuyo destino sería teórico se desactivan.
 - **Tres realizaciones por frase y modo:** las dos primeras llevan notas de paso y bordaduras en negra entre acordes en blanca (sin cifrado, verificadas); la tercera es la realización sin adornos.
@@ -71,7 +71,7 @@ Las modulaciones enarmónicas se basan en los procedimientos que expone Morales 
 
 1. Elige el modo (menor o mayor) y la frase.
 2. Elige la tonalidad en la fila de colores.
-3. Activa **Ejercicio** si quieres practicar con el bajo cifrado solo.
+3. Activa **Ejercicio** y elige **Bajo continuo** o **Bajo y soprano (Morris)** para practicar; elige también si ves bajo cifrado, grados o ambos.
 4. Ajusta arriba de la partitura el timbre (coro, clavecín o piano), el tempo, las voces que suenan, las resoluciones y los adornos.
 5. Presiona **▶ Escuchar**, o toca un acorde para oírlo solo.
 6. Revisa la verificación de la conducción de voces bajo la partitura.
