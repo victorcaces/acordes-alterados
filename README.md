@@ -4,9 +4,9 @@
 
 Herramienta para estudiar en contexto los acordes alterados de la armonía tonal: el acorde napolitano, las sextas aumentadas italiana, francesa y alemana, y la modulación enarmónica. Reúne **48 frases a cuatro voces de 16 compases**, escritas en pentagrama y con su análisis, que se pueden transportar a las 30 tonalidades y escuchar con coro, clavecín o piano. Material didáctico en español.
 
-▶ **Vista previa (úsalo en el navegador):** https://victorcaces.github.io/cadencias-alteradas/
+▶ **Vista previa (úsalo en el navegador):** https://victorcaces.github.io/acordes-alterados/
 
-[![Captura de Acordes alterados: partitura a cuatro voces con bajo cifrado y análisis](captura.jpg)](https://victorcaces.github.io/cadencias-alteradas/)
+[![Captura de Acordes alterados: partitura a cuatro voces con bajo cifrado y análisis](captura.jpg)](https://victorcaces.github.io/acordes-alterados/)
 
 *Haz clic en la imagen para abrir la herramienta.*
 
