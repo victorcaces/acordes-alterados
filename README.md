@@ -11,7 +11,7 @@ Herramienta para estudiar en contexto los acordes alterados de la armonía tonal
 *Haz clic en la imagen para abrir la herramienta.*
 
 **Autor:** Víctor Caces Riquelme · victorcaces@gmail.com · Licenciado en Ciencias y Artes Musicales, PUCV (Chile)
-**Versión:** 4.9 (18-12-2026)
+**Versión:** 5.0 (29-12-2026)
 **Desarrollo:** con asistencia de Claude (Anthropic) en la programación.
 
 ## Las cadencias completas
